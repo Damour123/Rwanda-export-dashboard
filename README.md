@@ -1,13 +1,13 @@
 # NISR Hackathon Competition 
 
-**📊** Overview****
+**📊Overview**
 
 An interactive R Shiny Dashboard for analyzing and forecasting Rwanda's export performance. This application provides data-driven insights to identify export opportunities, predict growth trends, and support policy decisions for economic development.
 
 Live App: Rwanda Export Growth Dashboard
 
 
-🎯** Objectives**
+**🎯Objectives**
 
 
 Analyze historical export trends and performance metrics
@@ -23,7 +23,7 @@ Support youth and SME engagement in export initiatives
 Inform data-driven policy recommendations
 
 
-🚀** Features**
+**🚀Features**
 
 
 📈 **Interactive Analytics**
@@ -47,7 +47,7 @@ Quadratic Trend: Accelerating/decelerating growth patterns
 
 Model Comparison: RMSE-based performance evaluation
 
-🌍 Global Insights
+**🌍 Global Insights**
 
 
 Top Exporters Analysis: Compare with world's leading export economies
@@ -56,7 +56,7 @@ Regional Benchmarking: East African Community performance metrics
 
 Interactive Maps: Visualize global export patterns
 
-💡 Policy Intelligence
+**💡 Policy Intelligence**
 
 
 Automated Alerts: Growth threshold notifications
@@ -65,7 +65,7 @@ Sector Recommendations: High-potential export opportunities
 
 Youth & SME Strategies: Inclusive growth initiatives
 
-🛠️ Technology Stack
+**🛠️ Technology Stack**
 
 
 Component	Technology
@@ -77,7 +77,7 @@ Forecasting	forecast package
 Interactive Tables	DT
 Hosting	shinyapps.io
 
-📁 Project Structure
+**📁 Project Structure**
 
 
 Rwanda_Export_Dashboard/
@@ -88,7 +88,7 @@ Rwanda_Export_Dashboard/
 ├── README.md             # Project documentation
 └── Documentation.pdf     # Comprehensive guide
 
-📊 Data Source
+**📊 Data Source**
 
 
 World Bank Indicator: https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?end=2024&locations=RW&start=1960&view=chart
@@ -96,10 +96,10 @@ Metric: Exports of goods and services (% of GDP)
 Coverage: 1960-Present, Global Country Data
 Update Frequency: Annual
 
-Tab Overview
+**Tab Overview**
 
 
-Tab	Description
+**Tab	Description**
 
 Home:	Introduction and forecast comparison
 Overview:	Key metrics and time series analysis
@@ -119,7 +119,7 @@ Forecasting
 - Linear: tslm(tsx ~ trend)
 - Quadratic: tslm(tsx ~ trend + I(trend^2))
 
-Performance Metrics
+**Performance Metrics**
 
 
 RMSE: Root Mean Square Error for model selection
@@ -129,18 +129,19 @@ CAGR: Compound Annual Growth Rate calculations
 AIC: Akaike Information Criterion for model fit
 
 
-📈 Key Insights
+**📈 Key Insights**
 
 
 Rwanda's Export Performance
-Strong Growth Trajectory: Consistent upward trend since 1995
 
-Model Consensus: All forecasting models predict continued expansion
+**Strong Growth Trajectory**: Consistent upward trend since 1995
 
-Regional Leadership: Competitive position within East African Community
+**Model Consensus**: All forecasting models predict continued expansion
+
+**Regional Leadership**: Competitive position within East African Community
 
 
-Strategic Recommendations
+**Strategic Recommendations**
 
 
 High-Potential Sectors
@@ -177,8 +178,9 @@ Youth and SME export initiatives
 
 Digital export platform development
 
-🔧 Installation & Local Development
-Prerequisites
+**🔧 Installation & Local Development
+Prerequisites**
+
 R (version 4.0+)
 
 RStudio (recommended)
@@ -189,7 +191,7 @@ install.packages(c(
   "shiny", "tidyverse", "plotly", "DT", "forecast"
 ))
 
-Run Locally
+**Run Locally**
 
 # Method 1: Using RStudio
 # Open app.R9 and click 'Run App'
@@ -197,7 +199,7 @@ Run Locally
 # Method 2: Command line
 shiny::runApp("path/to/Rwanda_Export_Growth")
 
-🌐 Deployment
+**🌐 Deployment**
 
 Shinyapps.io (https://www.shinyapps.io/)
 
@@ -214,8 +216,10 @@ rsconnect::setAccountInfo(
 # Deploy application
 rsconnect::deployApp('path/to/app')
 
-📊 Model Methodology
-Forecasting Approach
+**📊 Model Methodology**
+
+**Forecasting Approach**
+
 Data Preparation: Time series formatting and cleaning
 
 Model Fitting: Three distinct statistical approaches
@@ -224,7 +228,8 @@ Validation: RMSE-based performance evaluation
 
 Selection: Best model recommendation based on error metrics
 
-Technical Details
+**Technical Details**
+
 ARIMA: Automated parameter selection with stepwise = FALSE
 
 Confidence Intervals: 80% and 95% prediction intervals
@@ -232,8 +237,7 @@ Confidence Intervals: 80% and 95% prediction intervals
 Stationarity: Automated differencing for time series stability
 
 
-👨‍💻 Developer
-
+**👨‍💻 Developer**
 
 MUSENGIMANA Jean D'amour
 
