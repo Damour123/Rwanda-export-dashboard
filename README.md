@@ -57,3 +57,42 @@ An interactive R Shiny Dashboard for analyzing and forecasting Rwanda's export p
 | **Hosting** | shinyapps.io |
 
 ## 📁 Project Structure
+
+Rwanda_Export_Dashboard/
+|├── app.R # Main Shiny application|
+|├── exports_pct_gdp_tidy.csv # World Bank dataset|
+|├── README.md # Project documentation
+|└── Documentation.pdf # Comprehensive guide|
+
+
+## 📊 Data Source
+
+**World Bank Indicator**: [NE.EXP.GNFS.ZS](https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?end=2024&locations=RW&start=1960&view=chart)  
+**Metric**: Exports of goods and services (% of GDP)  
+**Coverage**: 1960-Present, Global Country Data  
+**Update Frequency**: Annual
+
+## 🎮 Tab Overview
+
+| Tab | Description |
+|-----|-------------|
+| **Home** | Introduction and forecast comparison |
+| **Overview** | Key metrics and time series analysis |
+| **Forecast Comparison** | Multi-model performance evaluation |
+| **ARIMA Forecast** | AutoRegressive Integrated Moving Average predictions |
+| **Linear Trend Forecast** | Straight-line projection model |
+| **Quadratic Trend Forecast** | Curved trend projections |
+| **Best Model Forecast** | Automated model selection results |
+| **Global Compare** | International benchmarking |
+| **Alerts & Policy** | Data-driven recommendations |
+
+## 🔧 Key Features Usage
+
+### Forecasting
+```r
+# Models implemented:
+- ARIMA: auto.arima() with comprehensive search
+- Linear: tslm(tsx ~ trend)
+- Quadratic: tslm(tsx ~ trend + I(trend^2))
+
+
