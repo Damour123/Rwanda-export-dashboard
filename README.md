@@ -1,13 +1,13 @@
 # NISR Hackathon Competition 
 
-📊 Overview
+**📊** Overview****
 
 An interactive R Shiny Dashboard for analyzing and forecasting Rwanda's export performance. This application provides data-driven insights to identify export opportunities, predict growth trends, and support policy decisions for economic development.
 
 Live App: Rwanda Export Growth Dashboard
 
 
-🎯 Objectives
+🎯** Objectives**
 
 
 Analyze historical export trends and performance metrics
@@ -23,10 +23,10 @@ Support youth and SME engagement in export initiatives
 Inform data-driven policy recommendations
 
 
-🚀 Features
+🚀** Features**
 
 
-📈 Interactive Analytics
+📈 **Interactive Analytics**
 
 
 Time Series Visualization: Explore export trends from 1960 to present
@@ -36,7 +36,7 @@ Multi-Country Comparison: Benchmark against EAC partners and global economies
 Key Performance Indicators: Real-time metrics including CAGR and growth rates
 
 
-🔮 Forecasting Models
+🔮 **Forecasting Models**
 
 
 ARIMA: AutoRegressive Integrated Moving Average for complex time series patterns
