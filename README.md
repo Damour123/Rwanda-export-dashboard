@@ -60,10 +60,10 @@ An interactive R Shiny Dashboard for analyzing and forecasting Rwanda's export p
 
 **Rwanda_Export_Dashboard/**
 
--├── app.R # Main Shiny application
--├── exports_pct_gdp_tidy.csv # World Bank dataset
--├── README.md # Project documentation
--└── Documentation.pdf # Comprehensive guide
+- app.R # Main Shiny application
+- exports_pct_gdp_tidy.csv # World Bank cleaned dataset
+- README.md # Project documentation
+- Documentation.pdf # Comprehensive guide
 
 
 ## 📊 Data Source
