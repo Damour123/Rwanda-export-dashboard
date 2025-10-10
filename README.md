@@ -197,7 +197,7 @@ r
 
 ### Required R Packages
 
-`r
+r
 install.packages(c(
   "shiny",        # Web application framework
   "tidyverse",    # Data manipulation and visualization
@@ -211,7 +211,7 @@ install.packages(c(
 
 ## Shinyapps.io
 
-``r
+r
 # Install rsconnect package
 install.packages('rsconnect')
 
@@ -269,7 +269,7 @@ rsconnect::deployApp('path/to/app')
 
 ### Model Specifications
 
-``r
+r
 # ARIMA Model
 auto.arima(ts_data, stepwise = FALSE, approximation = FALSE)
 
