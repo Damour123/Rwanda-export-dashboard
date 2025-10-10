@@ -90,7 +90,7 @@ An interactive R Shiny Dashboard for analyzing and forecasting Rwanda's export p
 ## 🔧 Key Features Usage
 
 ### Forecasting
-```r
+r
 # Models implemented:
 - ARIMA: auto.arima() with comprehensive search
 - Linear: tslm(tsx ~ trend)
